@@ -1,13 +1,96 @@
-<!DOCTYPE html>
-<html>
-    <head>
-        <meta charset="UTF-8">  
-        <title>EkoFastigheterHemsöktaHem</title>
-        <link href="BlodyMary.css" rel="stylesheet">
-    </head>
-<body>
-    <nav>
-        
-    </nav>
+<!doctype html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Eko Fastigheter förmedlar historiska och hemsökta bostäder till levande och odöda.">
+    <title>Eko Fastigheter | Hem med historia</title>
+    <link rel="stylesheet" href="BlodyMary.css">
+</head>
+<body class="index-page">
+    <a class="skip-link" href="#innehall">Hoppa till innehållet</a>
+
+    <header class="site-header">
+        <a class="brand" href="Index.html" aria-label="Eko Fastigheter, startsida">
+            <span class="brand-mark" aria-hidden="true">☾</span>
+            <span class="brand-name">Eko <span>Fastigheter</span></span>
+            <span class="brand-caption">Mäklarbyrån för det permanenta boendet</span>
+        </a>
+        <nav class="main-nav" aria-label="Huvudmeny">
+            <a class="nav-link is-current" href="Index.html" aria-current="page">Startsida</a>
+            <a class="nav-link" href="sida1.html">Hemsökta hem</a>
+            <a class="nav-link" href="sida2.html">Inventering</a>
+            <a class="nav-link" href="sida4.html">Kontakt</a>
+        </nav>
+        <a class="header-cta" href="sida2.html">Se inventeringen <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main id="innehall">
+        <section class="index-hero" aria-labelledby="sidrubrik">
+            <p class="eyebrow"><span class="eyebrow-rule"></span> En mäklarbyrå för levande och odöda</p>
+            <h1 id="sidrubrik">Ett hem är för evigt.<br><span>Vissa ägare också.</span></h1>
+            <p class="hero-subtitle">Välkommen till Eko Fastigheter — där historien har satt sig i väggarna och stannat.</p>
+            <p class="hero-description">Vi förmedlar sällsynta, karaktärsfulla bostäder med en historia som känns långt efter att solen gått ner. Spöken ingår i priset. Ingen visning sker dagtid.</p>
+            <div class="index-actions">
+                <a class="button button-primary" href="sida1.html">Upptäck våra hemsökta hem <span aria-hidden="true">→</span></a>
+                <a class="button button-secondary" href="sida2.html">Gå till inventeringen <span aria-hidden="true">↗</span></a>
+            </div>
+        </section>
+
+        <section class="index-links" aria-labelledby="hitta-rubrik">
+            <div class="section-heading">
+                <p class="eyebrow"><span class="eyebrow-rule"></span> Öppna rätt dörr</p>
+                <h2 id="hitta-rubrik">Vad söker Ni?</h2>
+                <p>Välj en avdelning i vårt register. Gå varsamt och stäng dörren efter er.</p>
+            </div>
+            <div class="index-links-grid">
+                <a class="index-link-card" href="sida1.html">
+                    <span class="index-link-number">I · Vår byrå</span>
+                    <h3>Hemsökta hem</h3>
+                    <p>Lär känna Eko Fastigheter och våra principer för ett boende med efterliv.</p>
+                    <span class="index-link-arrow" aria-hidden="true">→</span>
+                </a>
+                <a class="index-link-card" href="sida2.html">
+                    <span class="index-link-number">II · Objektregister</span>
+                    <h3>Inventeringen</h3>
+                    <p>Bläddra bland våra fyra utvalda egendomar och deras fasta invånare.</p>
+                    <span class="index-link-arrow" aria-hidden="true">→</span>
+                </a>
+                <a class="index-link-card" href="sida4.html">
+                    <span class="index-link-number">III · Byråns eko</span>
+                    <h3>Kontakt</h3>
+                    <p>Hitta öppettider, adress och vår rekommenderade väg till byrån.</p>
+                    <span class="index-link-arrow" aria-hidden="true">→</span>
+                </a>
+            </div>
+        </section>
+
+        <section class="index-feature" aria-labelledby="dagens-rubrik">
+            <div class="index-feature-art" role="img" aria-label="Etsad siluett av en gammal herrgård">
+                <svg viewBox="0 0 520 340" aria-hidden="true" focusable="false">
+                    <circle cx="390" cy="80" r="37" class="property-moon"></circle>
+                    <path d="M15 279c77-26 129-6 202 8 91-31 177-23 288-4v45H15z" class="property-hill"></path>
+                    <path d="M83 281V177l49-45 47 45v104m-96-104 49-46 48 46m-25 104v-72h-43v72m64 0V147l70-63 71 63v134m-141-134 70-64 71 64m-120 0h98m-89 29h28v-33h-28zm58 0h28v-33h-28zm-58 52h28v-33h-28zm58 0h28v-33h-28zm-15 53v-42q0-24 22-24t22 24v42m84 0V178l48-42 47 42v103m-95-103 48-43 47 43m-77 0h23v-30h-23zm41 0h23v-30h-23zm-254 0h432M28 282h466m-422 14h378" class="property-lines"></path>
+                </svg>
+            </div>
+            <div class="index-feature-copy">
+                <p class="eyebrow"><span class="eyebrow-rule"></span> Dagens mörka erbjudande</p>
+                <h2 id="dagens-rubrik">Dimslöjan</h2>
+                <p>En herrgård med evigt ekande gråt, en hembiträdesanda och dörrar som gärna stänger sig själva.</p>
+                <a class="button button-primary" href="sida3.html">Läs om fastigheten <span aria-hidden="true">→</span></a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a class="footer-brand" href="Index.html">Eko Fastigheter</a>
+        <p class="footer-motto">Vi förmedlar arv. Inte bara adresser.</p>
+        <p class="legal-warning"><span aria-hidden="true">⚠</span> Alla spöken är fastighetsbundna och ingår i köpet. Eko Fastigheter ansvarar inte för skrik, kalla fläckar eller plötsliga utslag av klåda efter att köpehandlingarna har undertecknats.</p>
+        <div class="footer-bottom">
+            <span>© Eko Fastigheter · Svartmåla Allén 13</span>
+            <a href="Index.html">Till startsidan</a>
+            <span>Ingen visning sker dagtid</span>
+        </div>
+    </footer>
 </body>
 </html>
