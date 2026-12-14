@@ -11,4 +11,4 @@
 - Lagt till aktuell menymarkering och en knapp för att gå till sidans början.
 - Lagt till en enkel 3D-tilt när man håller pekaren över huspanelerna.
 
-Husillustrationerna visas som enkla textblock. Formulären är prototyper och skickar inte svar till byrån.
+Husen har egna svartvita SVG-etsningar. Formulären är prototyper och skickar inte svar till byrån.

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title">
+  <title id="title">Etsning av den lilla stugan Sömnlösa Vinden</title>
+  <circle cx="500" cy="72" r="39" fill="#d7dce3"/>
+  <path d="M0 346 Q130 316 250 344 T480 338 T640 330 V420 H0Z" fill="#17181d"/>
+  <path d="M140 336V215l180-142 180 142v121z" fill="#17181d" stroke="#d7dce3" stroke-width="4"/>
+  <path d="M112 218 320 54l208 164M260 336v-99q0-60 60-60t60 60v99m-190-92h54v-54h-54zm132 0h54v-54h-54zm-84 0 27-54 27 54m103-80h36v-45h-36m-220 177h278m-290 18h302" fill="none" stroke="#a7b2c0" stroke-width="3"/>
+  <path d="M26 336v-91m0 0-22 38h17L0 326h23m587 10v-77m0 0-23 38h17l-20 39h25" fill="none" stroke="#d7dce3" stroke-width="5"/>
+  <path d="M40 360h560M90 378h460" fill="none" stroke="#71849a" stroke-width="2"/>
+</svg>

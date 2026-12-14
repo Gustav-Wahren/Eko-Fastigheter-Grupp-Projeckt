@@ -18,10 +18,23 @@ header {
 }
 
 .brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
     color: #eeeeF0;
-    font-family: Georgia, serif;
+    font-family: "UnifrakturMaguntia", "Old English Text MT", Georgia, serif;
     font-size: 24px;
+    letter-spacing: 1px;
     text-decoration: none;
+}
+
+.brand-symbol {
+    color: #a7b2c0;
+    font-size: 34px;
+}
+
+.brand-copy {
+    display: block;
 }
 
 .brand-note {
@@ -45,6 +58,9 @@ nav {
     border: 1px solid #71849a;
     text-decoration: none;
     transition: background-color 200ms, transform 200ms;
+    font-size: 13px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
 }
 
 .nav-link:hover {
@@ -64,17 +80,21 @@ main {
 }
 
 h1 {
-    font-family: Georgia, serif;
-    font-size: 42px;
+    font-family: "UnifrakturMaguntia", "Old English Text MT", Georgia, serif;
+    font-size: 48px;
+    font-weight: normal;
+    line-height: 1.15;
 }
 
 h2 {
-    font-family: Georgia, serif;
+    font-family: "UnifrakturMaguntia", "Old English Text MT", Georgia, serif;
     font-size: 30px;
+    font-weight: normal;
 }
 
 h3 {
-    font-family: Georgia, serif;
+    font-family: "UnifrakturMaguntia", "Old English Text MT", Georgia, serif;
+    font-weight: normal;
 }
 
 p {
@@ -86,9 +106,9 @@ p {
     flex-wrap: wrap;
     align-items: center;
     gap: 30px;
-    background-color: #28374d;
-    border: 3px solid #71849a;
-    padding: 30px;
+    background: linear-gradient(135deg, #28374d, #20232e 70%, #392e38);
+    border: 4px double #71849a;
+    padding: 40px;
     box-shadow: 0 10px 28px #101116;
 }
 
@@ -105,7 +125,7 @@ p {
     align-items: center;
     justify-content: center;
     background-color: #392e38;
-    border: 2px solid #71849a;
+    border: 3px double #71849a;
     color: #d7dce3;
     font-family: Georgia, serif;
     font-size: 28px;
@@ -124,6 +144,9 @@ p {
     text-decoration: none;
     cursor: pointer;
     transition: background-color 200ms, color 200ms, transform 200ms;
+    border: 1px solid #d7dce3;
+    letter-spacing: 1px;
+    text-transform: uppercase;
 }
 
 .button-dark {
@@ -227,9 +250,10 @@ p {
     flex-wrap: wrap;
     gap: 25px;
     background-color: #28374d;
-    border: 3px solid #71849a;
+    border: 4px double #71849a;
     padding: 25px;
     box-shadow: 0 10px 28px #101116;
+    background: linear-gradient(135deg, #28374d, #20232e 70%, #392e38);
 }
 
 .feature-picture {
@@ -239,7 +263,8 @@ p {
     min-height: 260px;
     align-items: center;
     justify-content: center;
-    background-color: #392e38;
+    background: linear-gradient(145deg, #392e38, #17181d);
+    border: 3px double #71849a;
     color: #d7dce3;
     font-family: Georgia, serif;
     font-size: 28px;
@@ -248,6 +273,7 @@ p {
 
 .house-art {
     transition: transform 300ms ease;
+    transform-style: preserve-3d;
 }
 
 .house-art:hover {
@@ -284,10 +310,10 @@ footer {
 }
 
 .page-title {
-    background-color: #28374d;
-    border: 3px solid #71849a;
+    background: linear-gradient(135deg, #28374d, #392e38);
+    border: 4px double #71849a;
     margin-bottom: 25px;
-    padding: 20px;
+    padding: 24px;
     box-shadow: 0 8px 20px #101116;
 }
 
@@ -295,13 +321,14 @@ footer {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 16px;
+    margin-bottom: 40px;
 }
 
 .property-card {
     display: flex;
     flex-direction: column;
     background-color: #28374d;
-    border: 2px solid #71849a;
+    border: 3px double #71849a;
     padding: 20px;
     box-shadow: 0 6px 16px #101116;
     transition: transform 200ms, border-color 200ms;
@@ -317,7 +344,8 @@ footer {
     min-height: 150px;
     align-items: center;
     justify-content: center;
-    background-color: #392e38;
+    background: linear-gradient(145deg, #392e38, #17181d);
+    border: 2px solid #71849a;
     color: #d7dce3;
     font-family: Georgia, serif;
     font-size: 24px;
@@ -334,9 +362,10 @@ footer {
 
 .detail-section {
     background-color: #28374d;
-    border: 2px solid #71849a;
+    border: 3px double #71849a;
     margin: 20px 0;
     padding: 20px;
+    box-shadow: 0 8px 20px #101116;
 }
 
 .contact-grid {
@@ -347,9 +376,15 @@ footer {
 
 .contact-box {
     background-color: #28374d;
-    border: 2px solid #71849a;
+    border: 3px double #71849a;
     padding: 20px;
     box-shadow: 0 6px 16px #101116;
+}
+
+.contact-box h2,
+.detail-section h2,
+.property-card h2 {
+    color: #d7dce3;
 }
 
 .contact-note {
@@ -377,6 +412,20 @@ footer {
 .form-field:focus,
 .search-field:focus {
     outline: 2px solid #d7dce3;
+}
+
+.house-image {
+    width: 100%;
+    max-height: 340px;
+    object-fit: contain;
+}
+
+.property-picture .house-image {
+    height: 150px;
+}
+
+.hero-picture .house-image {
+    max-height: 400px;
 }
 
 .search-field {
@@ -444,6 +493,18 @@ footer {
     border: 2px solid #71849a;
     margin-top: 15px;
     padding: 15px;
+}
+
+.prototype-note {
+    color: #b9c1cc;
+    font-size: 13px;
+}
+
+.closing-section {
+    background: linear-gradient(135deg, #392e38, #28374d);
+    border: 4px double #71849a;
+    padding: 30px;
+    text-align: center;
 }
 
 dialog {

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title">
+  <title id="title">Etsning av lägenhetshuset Fjärde Våningen</title>
+  <circle cx="500" cy="67" r="38" fill="#d7dce3"/>
+  <path d="M0 360 Q140 332 300 354 T640 344 V420 H0Z" fill="#17181d"/>
+  <path d="M188 356V81h260v275M160 81h316M178 356h280" fill="#17181d" stroke="#d7dce3" stroke-width="4"/>
+  <path d="M220 119h47v53h-47zm84 0h47v53h-47zm84 0h32v53h-32zm-168 86h47v53h-47zm84 0h47v53h-47zm84 0h47v53h-47zm-168 87h47v45h-47zm84 0h47v45h-47zm84 0h47v45h-47zm-62-181v56m84-56v56m-84 30v56m84-56v56" fill="none" stroke="#a7b2c0" stroke-width="3"/>
+  <path d="M160 356h316M180 372h276M208 390h220" fill="none" stroke="#71849a" stroke-width="2"/>
+  <path d="M60 356v-82m0 0-22 38h17l-20 44m550 0v-90m0 0-22 38h17l-20 52" fill="none" stroke="#d7dce3" stroke-width="5"/>
+</svg>
