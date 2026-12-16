@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Kontakt | Eko Fastigheter</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="BlodyMary.css">
+</head>
+<body>
+    <header>
+        <a class="brand" href="Index.html"><span class="brand-symbol" aria-hidden="true">⚿</span><span class="brand-copy">Eko Fastigheter<small class="brand-note">Mäklarbyrån för det permanenta boendet</small></span></a>
+        <nav>
+            <a class="nav-link" href="sida1.html">Hemsökta hem</a>
+            <a class="nav-link" href="sida2.html">Inventering</a>
+            <a class="nav-link" href="sida4.html">Kontakt</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="page-title">
+            <p>För seriösa intressenter</p>
+            <h1>Endast Personer Med Allvarliga Intressen</h1>
+            <p>Kontakta oss när det blivit mörkt. Vi svarar så snart vi kan.</p>
+        </div>
+
+        <div class="contact-grid">
+            <div class="contact-box">
+                <h2>Adress</h2>
+                <p>Eko Fastigheter<br>Svartmåla Allén 13<br>101 01 Evigt Mörker</p>
+                <div class="contact-note">
+                    <strong>Hitta hit</strong>
+                    <p>GPS-navigering stöds inte. Följ den tystaste stigen. Om ni hör tyst gråt, gå åt motsatt håll. Om ni känner er välkomna, vänd omedelbart. Det är en fälla!</p>
+                </div>
+            </div>
+
+            <div class="contact-box">
+                <h2>Kontakt</h2>
+                <p>Telefon: Endast via telegraf.</p>
+                <p>Icke-korporella enheter kan viska sitt meddelande i en tom brunn vid midnatt.</p>
+                <p>E-post besvaras endast om meddelandet kommer från en @antik-domän.</p>
+                <a class="button" href="#intresse">Öppna intresseformuläret</a>
+            </div>
+
+            <div class="contact-box">
+                <h2>Öppettider</h2>
+                <p><strong>Måndag–fredag:</strong> 19:00–04:00, endast när det är helt mörkt.</p>
+                <p><strong>Lördag:</strong> När dimman lättar. Det varierar, ofta händer det inte alls.</p>
+                <p><strong>Söndag:</strong> Stängt för veckans spökmöte.</p>
+            </div>
+
+            <div class="contact-box" id="intresse">
+                <h2>Bokningsprotokoll</h2>
+                <p>Fyll i frågorna om du vill fråga om en visning.</p>
+                <form class="contact-form" id="contact-form">
+                    <label class="form-label" for="boende">Är du levande eller en permanent boende?</label>
+                    <select class="form-field" id="boende" name="boende" required>
+                        <option>Levande</option>
+                        <option>Spöke eller gast</option>
+                    </select>
+
+                    <label class="form-label" for="blodflackar">Hur tar du bort blodfläckar från gamla trägolv?</label>
+                    <input class="form-field" id="blodflackar" name="blodflackar" type="text" required>
+
+                    <label class="form-label" for="energi">Varför vill du bo granne med en okänd mörk energi?</label>
+                    <textarea class="form-field" id="energi" name="energi" rows="4" maxlength="300" required></textarea>
+                    <p class="character-count"><span id="energy-count">0</span> av 300 tecken</p>
+
+                    <button class="button" type="submit">Sänd in intentionsförklaring</button>
+                </form>
+                <p class="form-message" id="contact-message" aria-live="polite" hidden></p>
+                <p class="footer-text">Formuläret är en prototyp och skickar inte svar ännu.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <h2>Eko Fastigheter</h2>
+        <p class="footer-text">Ingen visning sker dagtid.</p>
+        <a class="footer-link" href="Index.html">Till startsidan</a>
+    </footer>
+    <script src="script.js" defer></script>
+</body>
+</html>
