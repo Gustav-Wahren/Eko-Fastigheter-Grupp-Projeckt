@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Inventering | Eko Fastigheter</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts§.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="BlodyMary.css">
+</head>
+<body>
+    <header>
+        <a class="brand" href="Index.html"><span class="brand-symbol" aria-hidden="true">⚿</span><span class="brand-copy">Eko Fastigheter<small class="brand-note">Mäklarbyrån för det permanenta boendet</small></span></a>
+        <nav>
+            <a class="nav-link" href="sida1.html">Hemsökta hem</a>
+            <a class="nav-link" href="sida2.html">Inventering</a>
+            <a class="nav-link" href="sida4.html">Kontakt</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="page-title">
+            <p>Vår katalog över bostäder med bestående närvaro</p>
+            <h1>Inventeringen</h1>
+            <p>Fyra hem med historia. Samtliga spöken ingår i priset.</p>
+        </div>
+
+        <div class="inventory-tools">
+            <div class="tool-group">
+                <label class="tool-label" for="property-search">Sök bland husen</label>
+                <input class="search-field" id="property-search" type="search" placeholder="Namn eller egenskap">
+            </div>
+            <div class="tool-group">
+                <label class="tool-label" for="property-type">Typ av bostad</label>
+                <select class="search-field" id="property-type">
+                    <option value="all">Alla typer</option>
+                    <option value="herrgård">Herrgård</option>
+                    <option value="stuga">Stuga</option>
+                    <option value="radhus">Radhus</option>
+                    <option value="lägenhet">Lägenhet</option>
+                </select>
+            </div>
+            <div class="tool-group">
+                <label class="tool-label" for="property-sort">Sortera</label>
+                <select class="search-field" id="property-sort">
+                    <option value="az">Namn A–Ö</option>
+                    <option value="za">Namn Ö–A</option>
+                </select>
+            </div>
+            <label class="favorite-filter"><input id="favorites-only" type="checkbox"> Visa bara favoriter</label>
+            <button class="button button-dark" id="clear-filters" type="button">Rensa filter</button>
+            <p id="search-message" aria-live="polite">Visar fyra hus.</p>
+        </div>
+
+        <div class="property-grid">
+            <div class="property-card" data-property-id="dim-slojan" data-property-type="herrgård">
+                <button class="favorite-button" type="button" data-favorite="dim-slojan">♡ Spara som favorit</button>
+                <div class="property-picture house-art"><img class="house-image" src="dim-slojan.svg" alt="Etsning av herrgården Dimslöjan"></div>
+                <h2>Dimslöjan</h2>
+                <p>Herrgård · Evigt ekande gråt</p>
+                <ul>
+                    <li>En gråtande hembiträdesanda</li>
+                    <li>Dörrar slår igen av sig själva</li>
+                    <li>Kallt vatten i alla kranar</li>
+                </ul>
+                <p><strong>Pris:</strong> 1 500 000 dukater</p>
+                <a class="button" href="sida3.html#dim-slojan">Se detaljer och boka visning</a>
+            </div>
+
+            <div class="property-card" data-property-id="somnlosa-vinden" data-property-type="stuga">
+                <button class="favorite-button" type="button" data-favorite="somnlosa-vinden">♡ Spara som favorit</button>
+                <div class="property-picture house-art"><img class="house-image" src="somnlosa-vinden.svg" alt="Etsning av stugan Sömnlösa Vinden"></div>
+                <h2>Sömnlösa Vinden</h2>
+                <p>Liten stuga · Stöld av små metallföremål</p>
+                <ul>
+                    <li>Nycklar och mynt försvinner nattetid</li>
+                    <li>Lampor flimrar hela dygnet</li>
+                    <li>Spöket tänker aldrig flytta ut</li>
+                </ul>
+                <p><strong>Pris:</strong> 4 500 000 kusliga riksdaler</p>
+                <a class="button" href="sida3.html#somnlosa-vinden">Se detaljer och boka visning</a>
+            </div>
+
+            <div class="property-card" data-property-id="kallarens-tystnad" data-property-type="radhus">
+                <button class="favorite-button" type="button" data-favorite="kallarens-tystnad">♡ Spara som favorit</button>
+                <div class="property-picture house-art"><img class="house-image" src="kallarens-tystnad.svg" alt="Etsning av radhuset Källarens Tystnad"></div>
+                <h2>Källarens Tystnad</h2>
+                <p>Radhus · Visslande ljud i tomma korridorer</p>
+                <ul>
+                    <li>Svagt visslande ljud hörs hela tiden</li>
+                    <li>En korridor håller 40 grader</li>
+                    <li>Husdjur måste vara döda och utstoppade</li>
+                </ul>
+                <p><strong>Pris:</strong> 999 999 kr, exklusive exorcist</p>
+                <a class="button" href="sida3.html#kallarens-tystnad">Se detaljer och boka visning</a>
+            </div>
+
+            <div class="property-card" data-property-id="fjarde-vaningen" data-property-type="lägenhet">
+                <button class="favorite-button" type="button" data-favorite="fjarde-vaningen">♡ Spara som favorit</button>
+                <div class="property-picture house-art"><img class="house-image" src="fjarde-vaningen.svg" alt="Etsning av lägenhetshuset Fjärde Våningen"></div>
+                <h2>Fjärde Våningen</h2>
+                <p>Lägenhet · Möbler flyttar sig en centimeter</p>
+                <ul>
+                    <li>Möbler flyttar sig varje natt</li>
+                    <li>Svarta fläckar går inte att måla över</li>
+                    <li>Vaktmästaren sågs senast 1983</li>
+                </ul>
+                <p><strong>Pris:</strong> 2 100 000 spöksedlar</p>
+                <a class="button" href="sida3.html#fjarde-vaningen">Se detaljer och boka visning</a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <h2>Eko Fastigheter</h2>
+        <p class="footer-text">Ingen visning sker dagtid. Alla spöken är fastighetsbundna och ingår i köpet.</p>
+        <a class="footer-link" href="Index.html">Till startsidan</a>
+    </footer>
+    <script src="script.js" defer></script>
+</body>
+</html>
